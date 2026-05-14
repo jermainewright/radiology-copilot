@@ -106,6 +106,11 @@ flowchart LR
 
 ```text
 radiology-copilot/
+├── .github/
+│   └── workflows/
+│       └── pages.yml
+├── .gitignore
+├── .gitkeep
 ├── LICENSE
 ├── README.md
 ├── backend/
@@ -132,40 +137,60 @@ radiology-copilot/
 │   │       ├── imaging.py
 │   │       └── reporting.py
 │   └── pyproject.toml
+├── images/
+│   └── app-image.png
 ├── database/
 │   └── init.sql
 ├── docker-compose.yml
-├── frontend/
-│   ├── Dockerfile
-│   ├── app/
-│   │   ├── dashboard/page.tsx
-│   │   ├── globals.css
-│   │   ├── layout.tsx
-│   │   ├── login/page.tsx
-│   │   ├── page.tsx
-│   │   ├── reports/page.tsx
-│   │   ├── studies/[id]/page.tsx
-│   │   └── upload/page.tsx
-│   ├── components/
-│   │   ├── ai/chat-assistant.tsx
-│   │   ├── dashboard/analytics-cards.tsx
-│   │   ├── demo/
-│   │   ├── dicom/dicom-viewer.tsx
-│   │   ├── layout/sidebar.tsx
-│   │   ├── reports/report-editor.tsx
-│   │   ├── ui/
-│   │   └── upload/upload-dropzone.tsx
-│   ├── lib/
-│   │   ├── api.ts
-│   │   └── utils.ts
-│   ├── next.config.mjs
-│   ├── package.json
-│   ├── package-lock.json
-│   ├── postcss.config.js
-│   ├── tailwind.config.ts
-│   └── tsconfig.json
-└── images/
-    └── app-image.png
+└── frontend/
+    ├── .eslintrc.json
+    ├── Dockerfile
+    ├── app/
+    │   ├── dashboard/
+    │   │   └── page.tsx
+    │   ├── globals.css
+    │   ├── layout.tsx
+    │   ├── login/
+    │   │   └── page.tsx
+    │   ├── page.tsx
+    │   ├── reports/
+    │   │   └── page.tsx
+    │   ├── studies/
+    │   │   └── [id]/
+    │   │       └── page.tsx
+    │   └── upload/
+    │       └── page.tsx
+    ├── components/
+    │   ├── ai/
+    │   │   └── chat-assistant.tsx
+    │   ├── dashboard/
+    │   │   └── analytics-cards.tsx
+    │   ├── demo/
+    │   │   ├── demo-footer.tsx
+    │   │   └── theme-toggle.tsx
+    │   ├── dicom/
+    │   │   └── dicom-viewer.tsx
+    │   ├── layout/
+    │   │   └── sidebar.tsx
+    │   ├── reports/
+    │   │   └── report-editor.tsx
+    │   ├── ui/
+    │   │   ├── button.tsx
+    │   │   ├── card.tsx
+    │   │   └── input.tsx
+    │   └── upload/
+    │       └── upload-dropzone.tsx
+    ├── lib/
+    │   ├── api.ts
+    │   └── utils.ts
+    ├── next-env.d.ts
+    ├── next.config.mjs
+    ├── package.json
+    ├── postcss.config.js
+    ├── public/
+    │   └── .nojekyll
+    ├── tailwind.config.ts
+    └── tsconfig.json
 ```
 
 ## Prerequisites

@@ -3,12 +3,12 @@
 Radiology Copilot is a full-stack scaffold for an AI-assisted radiology workflow. It combines a Next.js clinical workbench, a FastAPI backend, PostgreSQL persistence, DICOM upload/parsing, a MONAI/PyTorch inference boundary, and OpenAI-powered streaming report drafts.
 
 <a href="https://faithokonkwor.github.io/radiology-copilot/">
-  <img src="/images/app-image.png" width="100%" alt="Radiology Copilot application preview" />
+  <img src="/images/app-image.png" width="100%"/>
 </a>
 
 ---
 
-🔗 **Live demo:** [faithokonkwor.github.io/radiology-copilot](https://faithokonkwor.github.io/radiology-copilot/)
+🔗 **[Live Demo](https://faithokonkwor.github.io/radiology-copilot/)**
 
 > [!IMPORTANT]
 > Radiology Copilot is a development scaffold for radiologist-in-the-loop workflows. It is **not** a certified medical device, does **not** provide autonomous diagnosis, and must not be used for clinical decisions without appropriate validation, security review, regulatory review, and qualified clinician sign-off.
